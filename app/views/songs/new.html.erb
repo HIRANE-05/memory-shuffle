@@ -1,0 +1,29 @@
+<h1>曲を登録する</h1>
+
+<%= form_with model: @song do |f| %>
+  <% if @song.errors.any? %>
+    <ul>
+      <% @song.errors.full_messages.each do |message| %>
+        <li><%= message %></li>
+      <% end %>
+    </ul>
+  <% end %>
+
+  <div>
+    <%= f.label :title %>
+    <%= f.text_field :title %>
+  </div>
+
+  <div>
+    <%= f.label :artist %>
+    <%= f.text_field :artist %>
+  </div>
+
+  <div>
+    <%= f.label :memory %>
+    <%= f.text_area :memory %>
+  </div>
+
+
+  <%= f.submit "登録する" %>
+<% end %>
