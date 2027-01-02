@@ -10,5 +10,12 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 0) do
+ActiveRecord::Schema[7.2].define(version: 2026_12_30_171513) do
+  create_table "songs", charset: "utf8mb4", force: :cascade do |t|
+    t.string "title", null: false
+    t.string "artist", null: false
+    t.text "memory"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+  end
 end
